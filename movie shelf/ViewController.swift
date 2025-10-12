@@ -1,0 +1,19 @@
+//
+//  ViewController.swift
+//  movie shelf
+//
+//  Created by Андрей Беседин on 12.10.2025.
+//
+
+import UIKit
+
+class ViewController: UIViewController {
+
+    override func viewDidLoad() {
+        super.viewDidLoad()
+        // Do any additional setup after loading the view.
+    }
+
+
+}
+
